@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-234944-95AC-OrdowskiA369378DoubleMersenneDualRiesel",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Thomas Ordowski singled out the double Mersenne prime $M=2^{2^7-1}-1$ as a possible dual Riesel number. Is $M$ a dual Riesel number? In other words, does the following statement hold?\n$$\\forall m\\in\\mathbb{Z}_{>0},\\quad \\lvert M-2^m\\rvert \\text{ is not prime}$$",
+          "title": "Is Ordowski’s double Mersenne prime a dual Riesel number?",
+          "value": "This asks for the dual Riesel status of a specific double Mersenne prime by testing the absolute difference from every positive power of two for primality."
+        },
+        "zh": {
+          "statement": "托马斯·奥多夫斯基指出，双梅森素数 $M=2^{2^7-1}-1$ 可能是对偶里塞尔数。问 $M$ 是否为对偶里塞尔数，即以下断言是否成立？\n$$\\forall m\\in\\mathbb{Z}_{>0},\\quad \\lvert M-2^m\\rvert \\text{ 不是素数}$$",
+          "title": "奥多夫斯基指出的双梅森素数是对偶里塞尔数吗？",
+          "value": "本题考察一个指定的双梅森素数是否为对偶里塞尔数，涉及它与每个指数为正整数的二的幂之差的绝对值的素性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Thomas Ordowski"
+        ],
+        "locator": "OEIS A369378, fourth paragraph of Comments, sentence naming the double Mersenne prime as a possible dual Riesel number.",
+        "path": "README.md",
+        "prior_credit": "Thomas Ordowski singled out this double Mersenne prime as a possible dual Riesel number. The surrounding remarks invoke the dual Riesel conjecture and cite Crocker’s theorem for the differences in which the Mersenne number is larger.",
+        "revision": "0c4325fd08272b6570979118da5acd55ec2bd372",
+        "sha256": "4b48015b415f978da168faa8fac1f8eb5220acf6413c0d778813bf0dbc9c6141"
+      },
+      "state": "preparing",
+      "target_digest": "09cb7c00dac62c0edaa598b2b2c4af299705e8590782943fbc1094506cad3ed7"
+    }
+  }
 }
