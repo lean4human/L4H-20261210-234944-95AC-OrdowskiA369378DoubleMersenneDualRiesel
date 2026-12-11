@@ -24,6 +24,30 @@
           "value": "本题考察一个指定的双梅森素数是否为对偶里塞尔数，涉及它与每个指数为正整数的二的幂之差的绝对值的素性。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is excluded as an exponent. At exponent one hundred twenty-seven the signed difference equals negative one and has magnitude one. Larger exponents yield negative signed differences whose positive magnitudes are still tested.",
+        "correspondence": {
+          "conclusion": "For every admitted exponent the natural number representing the magnitude of the difference is nonprime. The negation of primality admits the value one at the boundary.",
+          "correspondence": "The nested natural exponent fixes the specified numeral. The two outer powers and their difference are integer operations, and Int.natAbs provides the natural magnitude tested by the negated Nat.Prime predicate.",
+          "definitions": "The number is two raised to one less than the seventh power of two, minus one. The test uses the nonnegative magnitude of the integer difference between this number and a power of two.",
+          "hypotheses": "The exponent is a positive integer. Lean ranges over the natural numbers and applies an explicit strict positivity premise to admit exactly those integers.",
+          "reviewer": "site-review-mzv48StoD6PBSH4QBog9O73HOJsUdILHovcf9ghTeig",
+          "scope": "The registration asks about the explicitly named instance for seven. The general dual Riesel conjecture and its conditional application to ordinary Riesel numbers provide the surrounding context.",
+          "source_statement": "In the fourth Comments paragraph of OEIS entry A369378, Thomas Ordowski names the specific double Mersenne prime as a possible dual Riesel number. The immediately preceding sentence specifies the absolute difference test for all positive exponents."
+        },
+        "dependencies": "The proposition imports Mathlib for exponentiation, the integer absolute value function and natural primality. Crocker is cited in the entry for a part of the exponent range. The frozen statement uses no source conjecture or theorem as a hypothesis.",
+        "domains": "Positive integers are represented by positive natural numbers for exponentiation. The two terms in the difference are integers and the absolute value passed to primality is a natural number.",
+        "evidence": {
+          "audit_sha256": "779f8fea0d63f591435aec4d819727d6e67a474176dd432379618c22d464db4a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7924b60f86cfeff673092527fb3253aee4b804b6cf325f1f3bce875f1871c901"
+        },
+        "nonvacuity": "Exponent one satisfies the positivity premise, and arbitrarily large positive exponents satisfy it as well. The condition therefore covers both signs of the difference.",
+        "preparer": "site-publication-0c4325fd08272b6570979118da5acd55ec2bd372",
+        "reviewer": "site-review-mzv48StoD6PBSH4QBog9O73HOJsUdILHovcf9ghTeig",
+        "source_sha256": "4b48015b415f978da168faa8fac1f8eb5220acf6413c0d778813bf0dbc9c6141",
+        "target_digest": "09cb7c00dac62c0edaa598b2b2c4af299705e8590782943fbc1094506cad3ed7"
+      },
       "source": {
         "authors": [
           "Thomas Ordowski"
@@ -34,7 +58,7 @@
         "revision": "0c4325fd08272b6570979118da5acd55ec2bd372",
         "sha256": "4b48015b415f978da168faa8fac1f8eb5220acf6413c0d778813bf0dbc9c6141"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "09cb7c00dac62c0edaa598b2b2c4af299705e8590782943fbc1094506cad3ed7"
     }
   }

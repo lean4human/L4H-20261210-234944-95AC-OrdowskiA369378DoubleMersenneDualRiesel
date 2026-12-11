@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The inner natural subtraction is exact because the seventh power of two is one hundred twenty-eight. The outer subtraction is already in the integers.",
+      "clause": "double-mersenne-constant",
+      "conclusion": "Substituting this fixed numeral for the manuscript symbol gives the integer term used in every difference tested for nonprimality.",
+      "definitions": "The inner power is the seventh power of two in the natural numbers. Subtracting one gives one hundred twenty-seven as the exponent of the outer integer power of two. The final subtraction gives the named number.",
+      "dependencies": "The numeral uses standard natural and integer exponentiation and subtraction. It is inlined in the proposition with its arithmetic types shown.",
+      "hypotheses": "The fixed numeral is positive and odd by its form. Its description as a double Mersenne prime identifies the object and introduces no extra premise on the quantified exponent.",
+      "nonvacuity": "The fixed integer is well defined even at the first admitted exponent, one, and it has the same value for all larger exponents.",
+      "quantifiers": "The double Mersenne prime is a fixed number throughout the assertion for every positive integer exponent.",
+      "scope_and_credit": "Thomas Ordowski names this exact double Mersenne prime in the fourth paragraph of Comments in OEIS entry A369378.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero fails the premise. Exponent one is the first admitted value, and every larger natural number is also admitted.",
+      "clause": "positive-exponents",
+      "conclusion": "Each exponent satisfying the premise is subject to the nonprimality test. The conclusion must hold at every admitted exponent.",
+      "definitions": "The positive natural numbers identify with the positive integers and supply the natural exponent of the integer power of two.",
+      "dependencies": "The quantification uses the usual strict order on natural numbers. No index bound from the distinct exponent lower-bound conjecture enters this clause.",
+      "hypotheses": "Strict positivity is the sole restriction on the variable exponent. The source and the Lean target both allow every positive exponent.",
+      "nonvacuity": "Exponent one witnesses satisfiability and the admissible set is infinite. The bound is independent of the size of the fixed numeral.",
+      "quantifiers": "The universal natural-number binder followed by the positivity implication ranges over exactly the positive integers used as exponents in the source.",
+      "scope_and_credit": "The positive exponent range comes from the absolute difference condition immediately preceding Ordowski’s example in the fourth Comments paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The signed difference is positive below exponent one hundred twenty-seven. At that exponent it is negative one, and it is negative for all larger exponents. Int.natAbs handles each case.",
+      "clause": "integer-difference-magnitude",
+      "conclusion": "The number supplied to natural primality is exactly the absolute value of the difference in the manuscript.",
+      "definitions": "The two powers of two have integer bases, so the subtraction can be negative. Int.natAbs returns the nonnegative magnitude in the natural numbers.",
+      "dependencies": "This clause uses the standard integer subtraction and Int.natAbs operations. The magnitude is taken after subtraction and the domain of primality is natural numbers.",
+      "hypotheses": "The exponent is positive. There is no premise ordering the power of two and the fixed double Mersenne prime before the difference is formed.",
+      "nonvacuity": "The first admitted exponent gives a positive difference and exponent one hundred twenty-seven gives a negative difference. Both inputs are meaningful for the same magnitude function.",
+      "quantifiers": "For each positive exponent, the same absolute value operation is applied to the signed integer difference.",
+      "scope_and_credit": "The absolute value in Ordowski’s dual Riesel condition covers both signs. His citation to Crocker concerns the positive signed differences.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exponent one hundred twenty-seven the magnitude is one. Nonprimality includes that value, whereas requiring compositeness would change the proposition.",
+      "clause": "universal-nonprimality",
+      "conclusion": "The registered direction is the universal nonprimality assertion. A prime magnitude at a single admissible exponent would refute that assertion.",
+      "definitions": "The dual Riesel property tested here is the nonprimality of every magnitude of the difference from a power of two with positive exponent.",
+      "dependencies": "The magnitude is passed to the Mathlib natural primality predicate. The ordinary Riesel consequence and the cited positive-difference theorem are contextual results, with no role as premises of the target.",
+      "hypotheses": "The positivity premise is the only variable hypothesis. It applies uniformly when the power is below or above the fixed prime.",
+      "nonvacuity": "The conclusion is tested on an infinite range including exponents above one hundred twenty-seven, so the boundary calculation alone leaves substantive cases.",
+      "quantifiers": "The negation is local to primality within the universal quantifier, so it is required at each and every positive exponent.",
+      "scope_and_credit": "The open instance is Ordowski’s named example. Its frozen conclusion is the dual Riesel test; the neighboring ordinary Riesel conclusion is attributed in the entry to the cited conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7924b60f86cfeff673092527fb3253aee4b804b6cf325f1f3bce875f1871c901",
+  "repository": "lean4human/L4H-20261210-234944-95AC-OrdowskiA369378DoubleMersenneDualRiesel",
+  "reviewer_operation": "site-review-mzv48StoD6PBSH4QBog9O73HOJsUdILHovcf9ghTeig",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fourth Comments paragraph in OEIS entry A369378 gives the test for dual Riesel status and singles out the double Mersenne prime with outer exponent one hundred twenty-seven. The frozen manuscript and Lean target account for its fixed value, all positive exponents, integer subtraction, the natural absolute magnitude and the negation of primality. The boundary magnitude one is included. The ordinary Riesel implication, the general conjecture it invokes, the theorem attributed to Crocker for positive differences and the separate least-exponent question add no requested conclusion to the named instance.",
+  "source_digest": "4b48015b415f978da168faa8fac1f8eb5220acf6413c0d778813bf0dbc9c6141",
+  "target_id": "proposition"
+}
